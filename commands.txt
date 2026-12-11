@@ -1,0 +1,18 @@
+git clone https://github.com/mrandashev-commits/vending_machine.git
+cd vending_machine
+git checkout home_work_25
+git add src/model/MoneyAcceptor.java
+git commit -m "Add MoneyAcceptor interface"
+git add src/model/CoinAcceptor.java
+git commit -m "Implement MoneyAcceptor in CoinAcceptor"
+git add src/model/CardAcceptor.java
+git commit -m "Add CardAcceptor payment implementation"
+git add src/AppRunner.java
+git commit -m "Switch AppRunner to MoneyAcceptor and CardAcceptor"
+git add commands.txt
+git commit -m "Add commands.txt with git commands"
+git checkout master
+git merge home_work_25
+git push -u origin master
+git push -u origin home_work_25
+
